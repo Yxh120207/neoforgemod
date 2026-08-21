@@ -1,0 +1,13 @@
+{
+  "itemGroup.yxhmod": "Example Mod Tab",
+  "block.yxhmod.example_block": "Example Block",
+  "item.yxhmod.example_item": "Example Item",
+
+  "yxhmod.configuration.title": "My_First_Neoforge_Mod Configs",
+  "yxhmod.configuration.section.yxhmod.common.toml": "My_First_Neoforge_Mod Configs",
+  "yxhmod.configuration.section.yxhmod.common.toml.title": "My_First_Neoforge_Mod Configs",
+  "yxhmod.configuration.items": "Item List",
+  "yxhmod.configuration.logDirtBlock": "Log Dirt Block",
+  "yxhmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "yxhmod.configuration.magicNumber": "Magic Number"
+}
